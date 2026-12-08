@@ -5,7 +5,7 @@ toc: false
 date: ""
 sidebar: false
 anchor-sections: false
-image: "assets/images/seo.png"
+image: "assets/images/seo.webp"
 format:
   html:
     css: "assets/css/home.css"

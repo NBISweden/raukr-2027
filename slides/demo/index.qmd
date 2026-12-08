@@ -2,7 +2,7 @@
 title: "Demo Slides"
 author: "Roy Francis"
 description: "General Quarto and Reveal.js presentation features"
-image: "assets/featured.png"
+image: "assets/featured.webp"
 format: revealjs
 accordion:
   - ac-1:
@@ -744,21 +744,21 @@ iris |>
 ::: {.column width="50%"}
 
 ```markdown
-![](assets/featured.png)
+![](assets/featured.webp)
 ```
 
-![](assets/featured.png)
+![](assets/featured.webp)
 
 :::
 ::: {.column width="50%"}
 
 ```markdown
-![](assets/featured.png){width=50%}
-![](assets/featured.png){width=20%}
+![](assets/featured.webp){width=50%}
+![](assets/featured.webp){width=20%}
 ```
 
-![](assets/featured.png){width=50%}
-![](assets/featured.png){width=20%}
+![](assets/featured.webp){width=50%}
+![](assets/featured.webp){width=20%}
 
 :::
 ::::
@@ -767,33 +767,33 @@ iris |>
 
 ```markdown
 ::: {layout-ncol=3}
-![Caption for figure 1](assets/featured.png){#fig-layout-1 fig-align="center"}
+![Caption for figure 1](assets/featured.webp){#fig-layout-1 fig-align="center"}
 
-![Caption for figure 2](assets/featured.png){#fig-layout-2 fig-align="center"}
+![Caption for figure 2](assets/featured.webp){#fig-layout-2 fig-align="center"}
 
-![Caption for figure 3](assets/featured.png){#fig-layout-3 fig-align="center"}
+![Caption for figure 3](assets/featured.webp){#fig-layout-3 fig-align="center"}
 :::
 ```
 
 ::: {layout-ncol=3}
-![Caption for figure 1](assets/featured.png){#fig-layout-1 fig-align="center"}
+![Caption for figure 1](assets/featured.webp){#fig-layout-1 fig-align="center"}
 
-![Caption for figure 2](assets/featured.png){#fig-layout-2 fig-align="center"}
+![Caption for figure 2](assets/featured.webp){#fig-layout-2 fig-align="center"}
 
-![Caption for figure 3](assets/featured.png){#fig-layout-3 fig-align="center"}
+![Caption for figure 3](assets/featured.webp){#fig-layout-3 fig-align="center"}
 :::
 
 ## Images • Absolute positioning
 
 ```markdown
-![](assets/featured.png){.absolute top=250 left=0 height="450"}
-![](assets/featured.png){.absolute top=200 right=50 height="250"}
-![](assets/featured.png){.absolute bottom=0 right=200 height="200"}
+![](assets/featured.webp){.absolute top=250 left=0 height="450"}
+![](assets/featured.webp){.absolute top=200 right=50 height="250"}
+![](assets/featured.webp){.absolute bottom=0 right=200 height="200"}
 ```
 
-![](assets/featured.png){.absolute top=250 left=0 height="450"}
-![](assets/featured.png){.absolute top=200 right=50 height="250"}
-![](assets/featured.png){.absolute bottom=0 right=200 height="200"}
+![](assets/featured.webp){.absolute top=250 left=0 height="450"}
+![](assets/featured.webp){.absolute top=200 right=50 height="250"}
+![](assets/featured.webp){.absolute bottom=0 right=200 height="200"}
 
 ## Images • HTML
 
@@ -801,9 +801,9 @@ iris |>
 
 This image is 30% size.
 
-`<img src="assets/featured.png" style="width:30%;"/>`
+`<img src="assets/featured.webp" style="width:30%;"/>`
 
-<img src="assets/featured.png" style="width:30%;"/>
+<img src="assets/featured.webp" style="width:30%;"/>
 
 ## Images • R
 
@@ -813,14 +813,14 @@ R chunks can use `out-width` to control image dimensions.
 ```{{r}}
 #| echo: false
 #| out-width: "100px"
-knitr::include_graphics("assets/featured.png")
+knitr::include_graphics("assets/featured.webp")
 ```
 ````
 
 ```{r}
 #| echo: false
 #| out-width: "100px"
-knitr::include_graphics("assets/featured.png")
+knitr::include_graphics("assets/featured.webp")
 ```
 
 ## Stacking
@@ -833,10 +833,10 @@ Stack images and display incrementally
 ```markdown
 ::: {.r-stack}
 ::: {.fragment}
-![](assets/featured.png)
+![](assets/featured.webp)
 :::
 ::: {.fragment}
-![](assets/featured.png)
+![](assets/featured.webp)
 :::
 :::
 ```
@@ -846,10 +846,10 @@ Stack images and display incrementally
 
 ::: {.r-stack}
 ::: {.fragment}
-![](assets/featured.png){style="transform:rotate(-5deg);border:beige 40px solid;"}
+![](assets/featured.webp){style="transform:rotate(-5deg);border:beige 40px solid;"}
 :::
 ::: {.fragment}
-![](assets/featured.png){style="transform:rotate(5deg);border:beige 40px solid;"}
+![](assets/featured.webp){style="transform:rotate(5deg);border:beige 40px solid;"}
 :::
 :::
 
@@ -861,10 +861,10 @@ Stack images and display incrementally
 Stretch images to use up remaining space
 
 ```markdown
-![](assets/featured.png){.stretch}
+![](assets/featured.webp){.stretch}
 ```
 
-![](assets/featured.png){.stretch}
+![](assets/featured.webp){.stretch}
 
 ## Math expressions
 
@@ -1249,9 +1249,9 @@ flowchart LR
 
 This slide has a colorful background.
 
-## Big image {background-image="assets/featured.png"}
+## Big image {background-image="assets/featured.webp"}
 
-`## Big image {background-image="assets/featured.png"}`
+`## Big image {background-image="assets/featured.webp"}`
 
 This slide has a background image.
 
@@ -1262,7 +1262,7 @@ Change title slide background image by adjusting the following YAML parameters.
 ```
 ---
 title-slide-attributes:
-  data-background-image: "assets/featured.png"
+  data-background-image: "assets/featured.webp"
   data-background-size: "cover"
   data-background-opacity: "1"
 ---

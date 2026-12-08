@@ -2,7 +2,7 @@
 title: "Demo Lab"
 author: "Roy Francis"
 description: "This is a demo quarto lab document to showcase the theme, style and usage."
-image: "assets/featured.png"
+image: "assets/featured.webp"
 format: html
 accordion:
   - ac-1:
@@ -470,18 +470,18 @@ Images can be inserted using Markdown or HTML. In Markdown, Quarto attributes ca
 Using regular Markdown.
 
 ```
-![](assets/featured.png)
+![](assets/featured.webp)
 ```
 
-![](assets/featured.png)
+![](assets/featured.webp)
 
 By default, an image uses its actual size, constrained by the available width. You can change its displayed dimensions as shown below.
 
 ```
-![This is a caption](assets/featured.png){width=30%}
+![This is a caption](assets/featured.webp){width=30%}
 ```
 
-![This is a caption](assets/featured.png){width="30%"}
+![This is a caption](assets/featured.webp){width="30%"}
 
 This image is now 30% of the available width.
 
@@ -489,18 +489,18 @@ This image is now 30% of the available width.
 
 ```
 ::: {#fig-mylabel layout-ncol=2}
-![Caption for figure 1](assets/featured.png){width="40%" fig-align="center"}
+![Caption for figure 1](assets/featured.webp){width="40%" fig-align="center"}
 
-![Caption for figure 2](assets/featured.png){width="40%" fig-align="center"}
+![Caption for figure 2](assets/featured.webp){width="40%" fig-align="center"}
 
 These figures are interesting.
 :::
 ```
 
 ::: {#fig-mylabel layout-ncol="2"}
-![Caption for figure 1](assets/featured.png){width="40%" fig-align="center"}
+![Caption for figure 1](assets/featured.webp){width="40%" fig-align="center"}
 
-![Caption for figure 2](assets/featured.png){width="40%" fig-align="center"}
+![Caption for figure 2](assets/featured.webp){width="40%" fig-align="center"}
 
 These figures are interesting.
 :::
@@ -509,24 +509,24 @@ More figure options and layouts are described [here](https://quarto.org/docs/aut
 
 Here are some [Bootstrap](https://getbootstrap.com/docs/5.0/utilities/shadows/) styles:
 
-`![](assets/featured.png){width="20%" class="shadow-sm rounded"}`
+`![](assets/featured.webp){width="20%" class="shadow-sm rounded"}`
 
-![](assets/featured.png){width="20%" class="shadow-sm rounded"}
+![](assets/featured.webp){width="20%" class="shadow-sm rounded"}
 
-`![](assets/featured.png){width="20%" class="shadow rounded"}`
+`![](assets/featured.webp){width="20%" class="shadow rounded"}`
 
-![](assets/featured.png){width="20%" class="shadow rounded"}
+![](assets/featured.webp){width="20%" class="shadow rounded"}
 
-`![](assets/featured.png){width="20%" class="shadow-lg rounded-pill"}`
+`![](assets/featured.webp){width="20%" class="shadow-lg rounded-pill"}`
 
-![](assets/featured.png){width="20%" class="shadow-lg rounded-pill"}
+![](assets/featured.webp){width="20%" class="shadow-lg rounded-pill"}
 
 ### Using HTML
 
 The image below is displayed at 30% width.\
-`<img src="assets/featured.png" alt="Wooden dock overlooking a lake" style="width:30%;"/>`
+`<img src="assets/featured.webp" alt="Wooden dock overlooking a lake" style="width:30%;"/>`
 
-<img src="assets/featured.png" alt="Wooden dock overlooking a lake" style="width:30%;"/>
+<img src="assets/featured.webp" alt="Wooden dock overlooking a lake" style="width:30%;"/>
 
 ## Static images using R
 
@@ -537,14 +537,14 @@ The image below is displayed at 300 pixels wide.
 ````
 ```{{r}}
 #| out-width: 300px
-knitr::include_graphics("assets/featured.png")
+knitr::include_graphics("assets/featured.webp")
 ```
 ````
 
 ```{r}
 #| echo: false
 #| out-width: "300px"
-knitr::include_graphics("assets/featured.png")
+knitr::include_graphics("assets/featured.webp")
 ```
 
 The image below is displayed at 75 pixels wide and has a caption.
@@ -553,7 +553,7 @@ The image below is displayed at 75 pixels wide and has a caption.
 ```{{r}}
 #| out-width: 75px
 #| fig-cap: This is a caption
-knitr::include_graphics("assets/featured.png")
+knitr::include_graphics("assets/featured.webp")
 ```
 ````
 
@@ -561,7 +561,7 @@ knitr::include_graphics("assets/featured.png")
 #| echo: false
 #| out-width: "75px"
 #| fig-cap: This is a caption
-knitr::include_graphics("assets/featured.png")
+knitr::include_graphics("assets/featured.webp")
 ```
 
 See Quarto's [figure documentation](https://quarto.org/docs/authoring/figures.html) for more information. R-generated plots are demonstrated below.

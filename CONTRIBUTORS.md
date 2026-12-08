@@ -25,7 +25,7 @@ To edit, preview, and render documents, you need the following prerequisites:
 - To add a **topic**, create
   - **slides/topic/index.qmd**
   - **labs/topic/index.qmd**
-  - Add an **assets** folder with a featured image named `featured.png` with dimensions 800x600px
+  - Add an **assets** folder with a featured image named `featured.webp` with dimensions 800x600px
   - The YAML metadata should minimally look like this for labs:
 
     ```         
@@ -33,7 +33,7 @@ To edit, preview, and render documents, you need the following prerequisites:
     title: "Topic"
     author: "Author"
     description: "This topic covers this and that."
-    image: "assets/featured.png"
+    image: "assets/featured.webp"
     format: html
     ---
     ```
@@ -46,7 +46,7 @@ To edit, preview, and render documents, you need the following prerequisites:
     title: "Topic"
     author: "Author"
     description: "This topic covers this and that."
-    image: "assets/featured.png"
+    image: "assets/featured.webp"
     format: revealjs
     ---
     ```
@@ -85,8 +85,10 @@ git commit -m "Added topic-name"
 - Push your changes to your fork or branch and send a pull request like one of the options below
 
 ```
-nbisweden/raukr-2027:main <- nbisweden/raukr-2027:your-branch (preferred)
-nbisweden/raukr-2027:main <- your-fork/raukr-2027:main
+# if you have write access to the main repository
+nbisweden/raukr-2027:main <- nbisweden/raukr-2027:your-branch
+
+# if you do not have write access to the main repository
 nbisweden/raukr-2027:main <- your-fork/raukr-2027:your-branch
 ```
 
