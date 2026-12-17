@@ -41,6 +41,7 @@ jobs:
       - name: Setup quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
+          version: 1.11.9
           tinytex: true
       - run: quarto --version
 
