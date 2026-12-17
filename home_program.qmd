@@ -81,7 +81,7 @@ The workshop covers R programming practices and tools for efficient, reproducibl
 - A team project applying the workshop skills to an R data analysis workflow
 
 ::: {.callout-note}
-The exact topics may change based on participant feedback, instructor availability, and emerging trends in R programming.
+The exact topics may change based on participants' feedback, instructor availability, and emerging trends in R programming.
 :::
 
 ## Course materials

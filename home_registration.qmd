@@ -26,16 +26,16 @@ format:
 
 ## Entry requirements
 
-This workshop is intended for PhD students and researchers in the life sciences who already use R for bioinformatics data analysis and want to work at a more advanced level. Participants from the public sector, companies, and other relevant organizations are also welcome. To fully benefit from the workshop, you should be comfortable with:
+This workshop is intended for PhD students and researchers in the life sciences who already use R for data analysis and want to work at a more advanced level. Participants from the public sector, companies, and other relevant organizations are also welcome. To fully benefit from the workshop, you should be comfortable with:
 
 - Reading, writing, and transforming data
 - Installing and using third-party packages
 - Creating plots with base R and/or ggplot2
-- Working with R data types, including strings, vectors, data frames, and lists
+- Working with basic R data types, including strings, vectors, data frames, and lists
 - Writing functions and using control structures such as `if`, `for`, and `while`
 
 ::: {.callout-caution}
-This workshop is not intended for absolute beginners. If you have very little or no experience using R, we recommend starting with an introductory course first.
+This workshop is not intended for absolute beginners. If you have very little or no experience using R, we recommend starting with an introductory course first. For example; NBIS workshop [R Programming Foundations for Data Analysis](https://nbisweden.github.io/workshop-r/2611/).
 :::
 
 ### Certification and credits
@@ -54,8 +54,8 @@ The following fee structure applies:
 
 | | Academic | Non-academic |
 |---|---:|---:|
-|Early bird|12150 SEK|-|
-|Regular|14850 SEK|29700 SEK|
+|Early bird|[12150 SEK]{.badge .badge-primary}|-|
+|Regular|[14850 SEK]{.badge .badge-primary}|[29700 SEK]{.badge .badge-secondary}|
 
 ::: {.small}
 The fee is charged in Swedish kronor (SEK). The academic rate applies to universities, hospitals, and most government institutions. The non-academic rate applies to private companies and industry. If you are affiliated with both, the academic rate applies. If you are unsure which rate applies, contact us at raukr[at]nbis.se.
@@ -65,8 +65,8 @@ See [Key dates](#key-dates) for the relevant deadlines. Applying by the early bi
 
 - About 18% discount on the regular fee
 - Early notification of selection decision
-- Opportunity to book early travel and accommodation
-- Possibility for discounted rates at selected hotels in Visby
+- Early opportunity to book travel and accommodation
+- Possibility for discounted rates at selected hotels in Visby, see [Accomodation](#accommodation)
 
 ::: {.callout-note title="What the fee covers"}
 **Included**
@@ -86,10 +86,8 @@ See [Key dates](#key-dates) for the relevant deadlines. Applying by the early bi
 :::
 
 ::: {.callout-important}
-NBIS cannot invoice individuals. Invoices are issued to your institution after you confirm your place. Once invoiced, the fee cannot be cancelled or refunded.
+NBIS cannot invoice individuals. Invoices are issued to your institution after you confirm your participation. Once invoiced, the fee cannot be cancelled or refunded.
 :::
-
-
 
 ## Location
 
@@ -183,7 +181,7 @@ For photographs from previous workshops, visit our [Gallery](home_gallery.html).
 
 ## Accommodation
 
-We have a limited number of rooms available at a discounted rate for workshop participants. This is on a first-come, first-served basis. Early bird rate applicants are given priority for these rooms. Indicate in the registration form if you wish to book one of these rooms.
+We have a limited number of rooms available at a discounted rate for workshop participants. This is on a first-come, first-served basis. Early bird rate applicants are given priority for these rooms. We currently have agreements with Donners Hotel and Hotel Slotsbacken. Indicate in the registration form if you wish to book one of these rooms.
 
 Otherwise, participants are generally responsible for arranging their own accommodation. We recommend staying within walking or cycling distance of Campus Gotland. Several accommodation options used by previous participants are marked on the map.
 
