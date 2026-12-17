@@ -1,0 +1,199 @@
+---
+title: "Registration"
+pagetitle: "RaukR 2027 • Registration"
+date: ""
+sidebar: false
+format:
+  html:
+    number-sections: true
+---
+
+## Key dates
+
+::: {.grid}
+::: {.g-col-10}
+
+| Date | Milestone |
+|---|---|
+|11-Jan-2027|Application opens|
+|**04-Apr-2027 23:59**|Early bird rate deadline|
+|**23-May-2027 23:59**|Application deadline|
+|16-26 Aug 2027|Workshop|
+|26-Aug-2027|Project presentations, lunch included|
+
+:::
+:::
+
+## Entry requirements
+
+This workshop is intended for PhD students and researchers in the life sciences who already use R for bioinformatics data analysis and want to work at a more advanced level. Participants from the public sector, companies, and other relevant organizations are also welcome. To fully benefit from the workshop, you should be comfortable with:
+
+- Reading, writing, and transforming data
+- Installing and using third-party packages
+- Creating plots with base R and/or ggplot2
+- Working with R data types, including strings, vectors, data frames, and lists
+- Writing functions and using control structures such as `if`, `for`, and `while`
+
+::: {.callout-caution}
+This workshop is not intended for absolute beginners. If you have very little or no experience using R, we recommend starting with an introductory course first.
+:::
+
+### Certification and credits
+
+Please refer to our [FAQs](home_faq.html).
+
+## Selection
+
+We can accommodate approximately 40 participants. Selection criteria include meeting the entry requirements, motivation to attend, and gender and geographical balance. We accept international applicants, but applicants affiliated with a Swedish institution are prioritized.
+
+After the application period closes, we will review submissions and notify applicants of our decision. If accepted, you must confirm your place by the deadline given in the acceptance email. Once you confirm your participation, you will be invoiced and you are considered officially registered for the workshop.
+
+## Fee
+
+The following fee structure applies:
+
+| | Academic | Non-academic |
+|---|---:|---:|
+|Early bird|12150 SEK|-|
+|Regular|14850 SEK|29700 SEK|
+
+::: {.small}
+The fee is charged in Swedish kronor (SEK). The academic rate applies to universities, hospitals, and most government institutions. The non-academic rate applies to private companies and industry. If you are affiliated with both, the academic rate applies. If you are unsure which rate applies, contact us at raukr[at]nbis.se.
+:::
+
+See [Key dates](#key-dates) for the relevant deadlines. Applying by the early bird deadline provides:
+
+- About 18% discount on the regular fee
+- Early notification of selection decision
+- Opportunity to book early travel and accommodation
+- Possibility for discounted rates at selected hotels in Visby
+
+::: {.callout-note title="What the fee covers"}
+**Included**
+
+- Participation in lectures and workshops
+- Lunch on workshop days
+- Tea, coffee and snacks twice daily on workshop days
+- One official course dinner
+- Social activities
+- RaukR merchandise (T-shirt, stickers, etc.)
+
+**Not included**
+
+- Travel to and from Visby
+- Daily dinners
+- Food over the weekend
+:::
+
+::: {.callout-important}
+NBIS cannot invoice individuals. Invoices are issued to your institution after you confirm your place. Once invoiced, the fee cannot be cancelled or refunded.
+:::
+
+
+
+## Location
+
+![](assets/images/visby/visby.webp)  
+[Source: [VisitSweden](https://visitsweden.com/where-to-go/southern-sweden/gotland/visby/)]{.small}
+
+The workshop takes place in Visby on the island of Gotland, Sweden. This medieval town, which dates back to the 12th century, is a UNESCO World Heritage Site. For more information, visit [Visit Sweden](https://visitsweden.com/where-to-go/southern-sweden/gotland/visby/) and [Gotland Tourism](https://gotland.com/).
+
+[Medieval Week](https://medeltidsveckan.se/en/) (Medeltidsveckan), held annually in Visby since 1984, is Sweden's largest historical festival. It attracts thousands of visitors for medieval-themed activities, markets, and reenactments. Check the official website for the 2027 dates and book travel and accommodation early because demand is high during the festival. "Attending is optional, and we have no official arrangements for it.
+
+::: {.raukr-gallery-parent}
+::: {.raukr-gallery-child}
+![](assets/images/gotland/a.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/b.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/c.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/d.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/f.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/g.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/h.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/i.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/j.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/k.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/l.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/m.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/n.webp){group="gotland"}
+:::
+::: {.raukr-gallery-child}
+![](assets/images/gotland/o.webp){group="gotland"}
+:::
+:::
+
+### Getting there
+
+Visby is accessible from mainland Sweden by flight or ferry. See [Gotland Tourism](https://gotland.com/resa-hit-runt/) for general travel information.
+
+[Destination Gotland](https://www.destinationgotland.se/) operates ferries to Visby from Nynäshamn, south of Stockholm, and Oskarshamn. The journey from Nynäshamn takes about three hours. The Visby ferry terminal is within walking distance of Uppsala University Campus Gotland.
+
+![](assets/images/visby/destination-gotland.webp)  
+[Source: [DestinationGotland](https://www.destinationgotland.se/)]{.small}
+
+[Visby Airport](https://www.swedavia.com/visby/) offers flights to Stockholm and seasonal connections to other Swedish cities. The flight from Stockholm takes approximately one hour. The [airport bus](https://www.swedavia.com/visby/bus/) takes about 10 minutes to reach the city centre, and taxis are also available.
+
+### Venue
+
+{{< leaflet visby >}}
+
+The workshop is held at [Uppsala University Campus Gotland](https://www.uu.se/en/campus/gotland). The full address is:
+
+::: {.large}
+
+[B24/B25/B27 Lärosal](https://link.mazemap.com/q9F307rf)  
+Campus Gotland  
+Uppsala University  
+Cramérgatan 3  
+621 57 Visby  
+Gotland, Sweden  
+
+:::
+
+<!-- I commented this note out as I think it is too negative :). /Sebastian
+::: {.callout-note}
+The classroom windows may be left open in case the room gets warm. If you are easily disturbed by external noise, it might a good idea to bring noise cancelling headphones for practical labs (we are close to Visby harbor). If it's a wet summer, it might be cold in the classroom, so it's good to carry couple of pieces of warm clothing.
+:::
+-->
+
+For photographs from previous workshops, visit our [Gallery](home_gallery.html).
+
+## Accommodation
+
+We have a limited number of rooms available at a discounted rate for workshop participants. This is on a first-come, first-served basis. Early bird rate applicants are given priority for these rooms. Indicate in the registration form if you wish to book one of these rooms.
+
+Otherwise, participants are generally responsible for arranging their own accommodation. We recommend staying within walking or cycling distance of Campus Gotland. Several accommodation options used by previous participants are marked on the map.
+
+## Register
+
+Before proceeding, please read all the information on this page and the [FAQs](home_faq.html).
+
+**Registration is not open yet.**
+
+
+<!--
+[[{{< fa clipboard-list >}} Registration Form](https://nbis.typeform.com/raukr-2027) {{< fa arrow-up-right-from-square >}}]{.btn .btn-primary .large}
+-->

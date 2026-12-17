@@ -9,7 +9,6 @@ project:
     - "!home_contents.qmd"
     - "!home_precourse.qmd"
     - "!home_schedule.qmd"
-    - "!home_registration.qmd"
 
 website:
   open-graph: true
@@ -25,8 +24,8 @@ website:
         href: "index.qmd"
       - text: "Program"
         href: "home_program.qmd"
-      # - text: "Registration"
-      #   href: "home_registration.qmd"
+      - text: "Registration"
+        href: "home_registration.qmd"
       - text: "Gallery"
         href: "home_gallery.qmd"
       - text: "FAQ"
