@@ -10,7 +10,7 @@ format:
 
 ## Guest instructors
 
-::: {.profile-parent .profile-guest}
+::: {.profile-parent}
 ::: {.profile-child}
 
 ::: {.profile-effect}

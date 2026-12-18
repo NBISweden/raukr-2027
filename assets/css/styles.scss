@@ -420,14 +420,7 @@ $callout-icon-color: str-replace("#{$body-color}", "#", "%23");
   display: -ms-grid;
   display: grid;
   gap: 1em;
-}
-
-.profile-guest {
   grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
-}
-
-.profile-about {
-  grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
 }
 
 .profile-child {
@@ -439,11 +432,6 @@ $callout-icon-color: str-replace("#{$body-color}", "#", "%23");
   width: 250px;
   -o-object-fit: cover;
   object-fit: cover;
-}
-
-.profile-about img {
-  height: 150px;
-  width: 150px;
 }
 
 .profile-effect {
